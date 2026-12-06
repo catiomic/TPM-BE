@@ -1,0 +1,9 @@
+{
+  "name": "sistem-inventaris-manager",
+  "version": "1.0.0",
+  "description": "CLI inventaris in-memory untuk manager, dengan simulasi operasi async.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js"
+  }
+}
